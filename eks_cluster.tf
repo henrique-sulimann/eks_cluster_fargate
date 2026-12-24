@@ -17,7 +17,7 @@ module "eks_cluster" {
     GithubOrg   = "terraform-aws-modules"
   }
     fargate_profiles = {
-      wab-interaxa-adapter = {
+      example-adapter = {
         namespace = "default"
       }
       kube-system = {
